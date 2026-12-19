@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# OS & Editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & local environment
+*.log
+.env
+.env.*
+*.bak
+
+# Keep dist/chat-sync/ tracked so ZIP downloads and 1-command installs
+# work out of the box without requiring a local build step.
